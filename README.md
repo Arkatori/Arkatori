@@ -1,7 +1,7 @@
 # Arkatori — Roblox Gameplay & Systems Programmer
 
 **B.S. in Computer Science (Minor in Math)** | Austin, TX | Open to Full-Time & Contract Roles  
-[LinkedIn](https://www.linkedin.com/in/jason-liu-tx/) • [Email](mailto:jwl1337@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/jason-liu-tx/) • [Email](mailto:jwl1337@gmail.com) • [Roblox Profile](https://www.roblox.com/users/24778369/profile)
 
 Gameplay and systems programmer specializing in high-concurrency Luau architecture, custom network replication, spatial optimization, combat systems, and reactive UI. Experienced in shipping and scaling live titles with **75M+ combined plays**.
 
